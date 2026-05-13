@@ -1,0 +1,40 @@
+2026-05-12 17:36:56,711 (HH:mm:ss.SSS) [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection(36) - Parsing relationship: /_rels/.rels
+2026-05-12 17:36:56,780 (HH:mm:ss.SSS) [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection(36) - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-12 17:36:56,780 (HH:mm:ss.SSS) [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection(36) - Parsing relationship: /_rels/.rels
+2026-05-12 17:36:56,829 (HH:mm:ss.SSS) [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection(36) - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-12 17:36:56,846 (HH:mm:ss.SSS) [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection(36) - Parsing relationship: /_rels/.rels
+2026-05-12 17:36:56,895 (HH:mm:ss.SSS) [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection(36) - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-05-12 17:36:56,896 (HH:mm:ss.SSS) [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection(36) - Parsing relationship: /_rels/.rels
+2026-05-12 17:36:56,977 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Starting TC003_LoginDDT*****
+2026-05-12 17:37:00,489 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Finished TC003_LoginDDT*****
+2026-05-12 17:37:00,501 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Starting TC003_LoginDDT*****
+2026-05-12 17:37:13,308 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Finished TC003_LoginDDT*****
+2026-05-12 17:37:13,340 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Starting TC003_LoginDDT*****
+2026-05-12 17:37:25,870 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Finished TC003_LoginDDT*****
+2026-05-12 17:37:25,883 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Starting TC003_LoginDDT*****
+2026-05-12 17:37:37,881 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Finished TC003_LoginDDT*****
+2026-05-12 17:37:37,898 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Starting TC003_LoginDDT*****
+2026-05-12 17:37:50,653 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Finished TC003_LoginDDT*****
+2026-05-12 17:37:50,685 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Starting TC003_LoginDDT*****
+2026-05-12 17:38:05,669 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Finished TC003_LoginDDT*****
+2026-05-12 17:38:05,689 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Starting TC003_LoginDDT*****
+2026-05-12 17:38:18,389 (HH:mm:ss.SSS) [main] INFO  testCases.TC003_LoginTDD(36) - ***** Finished TC003_LoginDDT*****
+2026-05-12 17:39:10,497 (HH:mm:ss.SSS) [main] DEBUG org.testng.TestNG(36) - suiteXmlPath: "C:\Users\dines\eclipse-workspace\OpenCart_2k26\test-output\testng-failed.xml"
+2026-05-12 17:39:10,809 (HH:mm:ss.SSS) [main] INFO  org.testng.internal.Utils(36) - [TestNG] Running:
+  C:\Users\dines\eclipse-workspace\OpenCart_2k26\test-output\testng-failed.xml
+
+2026-05-12 17:39:16,440 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Starting TC001_AccountResistrationTest *****
+2026-05-12 17:39:16,767 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Clicked on My Account Link *****
+2026-05-12 17:39:18,944 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Clicked on My Resister Link *****
+2026-05-12 17:39:18,964 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Providing customer details... *****
+2026-05-12 17:39:23,489 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Validating expected msg... *****
+2026-05-12 17:39:23,580 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Finished TC001_AccountResistrationTest *****
+2026-05-12 17:40:03,121 (HH:mm:ss.SSS) [main] DEBUG org.testng.TestNG(36) - suiteXmlPath: "C:\Users\dines\eclipse-workspace\OpenCart_2k26\Grouping.xml"
+2026-05-12 17:40:03,455 (HH:mm:ss.SSS) [main] INFO  org.testng.internal.Utils(36) - [TestNG] Running:
+  C:\Users\dines\eclipse-workspace\OpenCart_2k26\Grouping.xml
+
+2026-05-12 17:40:10,615 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Starting TC001_AccountResistrationTest *****
+2026-05-12 17:40:11,087 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Clicked on My Account Link *****
+2026-05-12 17:40:13,012 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Clicked on My Resister Link *****
+2026-05-12 17:40:13,020 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Providing customer details... *****
+2026-05-12 17:40:22,026 (HH:mm:ss.SSS) [main] INFO  testCases.TC001_AccountResistrationTest(36) - ***** Validating expected msg... *****
